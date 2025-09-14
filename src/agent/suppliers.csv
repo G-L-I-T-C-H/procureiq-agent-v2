@@ -1,0 +1,8 @@
+```csv
+name,price,reviews,rating,estimated_delivery_time,verified_status,email,phone
+Supplier A,$1000,0,0,1 week,Yes,22b143@psgitech.ac.in,7010030190
+Supplier B,$1200,10,4,2 weeks,Yes,sanjithkaran22@gmail.com,7010030190
+Supplier C,$950,5,3,1 week,No,22b143@psgitech.ac.in,7010030190
+Supplier D,$1150,20,4.5,3 weeks,Yes,sanjithkaran22@gmail.com,7010030190
+Supplier E,$1050,0,0,1 week,No,22b143@psgitech.ac.in,7010030190
+```
